@@ -1,45 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="icon" href="../images/workplace.jpg">
-    <link rel="stylesheet" href="../css/victor.css">
-</head>
+    <meta charset="UTF-8" />
+    <meta name="keywords" content="web developer, portfolio, HTML, CSS, JavaScript, websites, awka, nigeria" />
+    <meta name="description" content="Welcome to my portfolio website showcasing my skills in web development." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact info</title>
+    <link 
+    rel="shortcut icon"
+     href="../images/WhatsApp Image 2026-08-01 at 14.55.11.jpeg" 
+     type="image/x-icon" 
+     />
+    <link rel="stylesheet" href="../css/kendra.css" />
+    <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
 <body>
-    <h1>Contact Us</h1>
-    <img src="../images/character.png" alt="" style="width: 71px; height: 71px; border-radius: 50%; border: 1px solid black;">
-    <form action="#" method="post">
-        <label for="name">Name:</label>
+  /* This is the navigation bar */
+   <nav>
+    <ul>
+  <li><a href="../index.html">Home</a></li>
+  <li><a href="./about.html">About me</a></li>
+  <li><a href="./contact.html">Contact info</a></li>
+  <li><a href="./projects.html">Project page</a></li>
+  <li><a href="./testimonials.html">Testimonials</a></li>
+  <li style="display: flex; justify-content: space-around"></li>
+</ul>
+    </nav>
+      <div>
+        <form action="#" method="post">
+           <h1 style="text-align:center;color: rgb(0, 0, 0); font-size: xx-large;">Contact Us</h1>
+        <label for="name">First Name:</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="name">Last Name:</label>
         <input type="text" id="name" name="name" required><br>
 
         <label for="age">Age:</label>
         <input type="number" id="age" name="age" required><br>
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required><br>
-
-        <label>Gender:</label><br>
-        <label for="male">Male</label>
-        <input type="radio" name="gender" id="male" value="male"><br>
-        <label for="female">Female</label>
-        <input type="radio" name="gender" id="female" value="female"><br>
-
-        <label>Courses:</label><br>
-        <input type="checkbox" id="course1" name="courses1" value="course1">
-        <label for="course1">Course 1</label><br>
-        <input type="checkbox" id="course2" name="courses2" value="course2">
-        <label for="course2">Course 2</label><br>
-        <input type="checkbox" id="course3" name="courses3" value="course3">
-        <label for="course3">Course 3</label><br>
-
+        <select>id="gender" name="gender">
+            <option value=""disabled selected>Select your gender</option>
+        <option value="">Male</option>
+        <option value="female">Female</option>
+        <option value="others">Others</option>
+    </select><br>
+         
+         <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br> 
+  
+        <select>id="gender" name="gender">
+            <option value=""disabled selected>Select your state</option>
+        <option value="abia">Abia</option>
+        <option value="adamawa">Adamawa</option>
+        <option value="akwa-ibom">Akwa-ibom</option>
+        <option value="anambra">Anambra</option>
+        <option value="bauchi">Bauchi</option>
+        <option value="bayelsa">Bayelsa</option>
+        <option value="benue">Benue</option>
+        <option value="borno">Borno</option>
+        <option value="cross river">Cross-River</option>
+        <option value="delta">Delta</option>
+        <option value="ebonyi">Ebonyi</option>
+        <option value="edo">Edo</option>
+        <option value="ekiti">Ekiti</option>
+        <option value="enugu">Enugu</option>
+        <option value="gombe">Gombe</option>
+        <option value="imo">Imo</option>
+        <option value="jigawa">Jigawa</option>
+        <option value="kaduna">Kaduna</option>
+        <option value="kano">Kano"</option>
+        <option value="kastina">Kastina</option>
+        <option value="kebbi">Kebbi</option>
+        <option value="kogi">Kogi</option>
+        <option value="kwara">Kwara</option>
+        <option value="lagos">Lagos</option>
+        <option value="nasarawa">Nasarawa</option>
+        <option value="niger">Niger</option>
+        <option value="ogun">Ogun</option>
+        <option value="ondo">Ondo</option>
+        <option value="osun">Osun</option>
+        <option value="oyo">Oyo</option>
+        <option value="plateau">Plateau</option>
+        <option value="rivers">Rivers</option>
+        <option value="sokoto">Sokoto</option>
+        <option value="taraba">Taraba</option>
+        <option value="yobe">Yobe</option>
+        <option value="zamfara">Zamfara</option>
+        <option value="FCT">Federal Capital Territory</option>
+    </select></br>
         <label for="message">Message:</label>
         <textarea id="message" name="message" rows="4" required></textarea><br>
 
         <input type="submit" value="Send Message">
         <!-- <button type="submit">Send Message</button> -->
     </form>
-    <a href="./about.html">Go to About Page</a>
-</body>
+    </div>
+    <a href="./projects.html"><button>More info</button></a>
+    <footer>
+      <h3>Worked with:</h3>
+      <ul style="display: flex; justify-content: space-around;">
+        <li><a href="https://www.instagram.com"><br><i class="fa-brands fa-instagram"></i></br>Instagram</a></li>
+        <li><a href="https://www.linkdeln.com/"><br><i class="fa-brands fa-linkedin-in"></i></br>Linkdeln</a></li>
+         <li><a href="https://aws.amazon.com/"><br><i class="fa-brands fa-amazon"></i></br>AWS</a></li>
+          <li><a href="https://www.x.com/"><br><i class="fa-brands fa-twitter"></i></br>Twitter</a></li>
+      </ul>
+     <p>&copy ; <span id="year"></span> Chibugom Asielue. All rights reserved.</p>
+    </footer>
+    <!-- Link external JavaScript file -->
+    <script src="../css/script.js"></script>
+  </body>
 </html>

@@ -1,106 +1,234 @@
+/* These are the styles for the unodered list for all the pages */
 ul {
 display: flex;
-justify-content: center;
-gap: 20px;
-padding: 0%;
-margin: 0%;
+justify-content: space-around;
+color: #fff;
+background-color:transparent;
+align-items: center;
 list-style-type:none;
-background-color: #010000;
+margin: 0;
+padding: 0;
+}
+
+li{
+list-style-type:none;
+background-color: transparent;
 align-items: center;
 color: white;
+padding: 0 15px;
 } 
-p {
-  color: rgb(231, 236, 239);
-  font-size: 14px;
+
+li a{
+  text-decoration: none;
+  color: white;
 }
+nav{
+  color: #fff;
+  background-color: #010000;
+  overflow: hidden;
+  width: 100%;
+  margin: 0%;
+  border-radius: 0;
+  padding: 10px 0;
+}
+
+/* These are the styles for the body of each page */
+body{
+  background-color: rgba(255, 255, 255, 0.6);
+ background-image: url('../images/WhatsApp Image 2026-08-01 at 14.55.11.jpeg');
+ background-size: cover;
+ background-blend-mode: overlay;
+ background-position: center;
+ background-repeat: no-repeat;
+ color: #000000;
+ margin: 0;
+ padding: 0 10px;
+ 
+}
+
+p {
+  color:  #000000;
+  font-weight: 200;
+  font-size: larger;
+  background-color:transparent;
+  line-height: 1.7;
+  margin-bottom: 20px;
+   padding: 0 20px;
+   text-align: center;
+}
+
 main{
   display: flex;
   align-items: center;
   justify-content: space-around;
-  background-color: rgb(24, 3, 8);
-  gap: 30px;
-  padding: 40px;
+  margin-top: 50px;
+  padding: 20px 0;
+  width: 100%;
+  min-width: 80vh;
 }
+button {
+  background-color: rgb(6, 37, 104);
+  color: rgb(235, 226, 226);
+  border: none;
+  padding: 15px 60px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button a{
+  color: #fff;
+  text-decoration: none;
+}
+
+/* These are the styles for the images */
 img {
   width: 400px;
  height: 400px;
- object-fit: cover;
+ /* object-fit: cover; */
   border-radius: 50%;
+  margin-left: 30px;
 }
-h1{
-color: rgba(223, 223, 232, 0.984);
-  text-align:left;
+h1 {
+color: rgba(0, 0, 0, 0.984);
+  text-align:center;
+  font-weight: bolder;
   font-family: Arial Narrow Bold;
-  font-size: 36px;
+  margin-top: 0px;
+  font-size:xx-large;
+   padding: 0 10px;
 }
 a {
-  color: rgba(171, 174, 200, 0);
+  color: rgb(223, 224, 228);
   background-color:rgb(0, 0, 0);
   text-align: left;
 }
 
-/* body{
-  background-image: url('workplace.jpg');
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-size: 100% 100%;
-} */
-
-table, tr, th, td {
-  border: 1px solid black;
-  border-collapse: collapse;
+/* theses are the styles for the footer */
+footer {
+color: white;
+ background-color:rgb(0, 0, 0);;
+ margin: 0 auto;
+ padding: 20px ;
+ text-align: center;
+ gap: 2rem;
+ margin-top: auto;
 }
 
-th, td {
-  /* background-color: lime; */
-  padding: 8px;
+footer h3{
+color:#fff;
+text-align: left;
+font-size:small
 }
 
-table {
-  width: 100%;
+footer ul{
+  display: flex;
+  justify-content: space-between;
+  padding: 0;
+}
+
+footer li{
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+footer p {
   margin-top: 20px;
+  font-size: small;
+  color: #fff;
 }
 
-img{
+
+form{
+  color: #010000;
+  font-size: larger;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  margin: 0 auto;
+  max-width: 600px;
+  background: rgba(225, 114, 114, 0.925);
+  padding: 20px ;
   border-radius: 12px;
+  font-size: larger;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
-th, td{
+form h1{
   text-align: center;
+  margin-bottom: 4px;
+  font-size: large;
+  color: #0b030307;
 }
 
-#myHeader {
-  background-color: lightblue;
-  color: black;
-  padding: 40px;
-  text-align: center;
+/* These are the styles for the input part of the contact page */
+input, textarea {
+width: 80%;
+padding: 10px;
+margin-bottom: 10px;
+border-radius: 5px;
+border: none;
 }
 
-/* tr:nth-child(even){
-  background-color: lightgray;
-} */
+ input[type="submit"] {
+background-color: rgb(6, 37, 104);
+color: #fff;
+cursor: pointer;
+width: 50%;
+ }
 
-/* td:nth-child(2), th:nth-child(2){
-  background-color: maroon;
-} */
+ /* These are the styles for the project page */
+ .project-mansory{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 24px;
+ }
 
-/* .first3-para {
-  color: red;
-  font-size: 20px;
-  font-family: Arial, sans-serif;
+ .project{
+  background-color: rgba(225, 114, 114, 0.925);
+  border-radius: 12px;
+  padding: 15px;
+  color: #010000;
+ }
+
+ .project img{
+  display: block;
+  max-width: 1600px;
+  height: 300px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin: 0 auto;
+ }
+
+/* These are the styles for the testimonial page */
+  #testimonials{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    max-width: 1000px;
+    padding: 40px 20px;
+    border-radius: 12px;
+    margin: 0 70px;
 }
 
-.second3-para {
-  color: blue;
-  font-size: 20px;
-  font-family: Arial, sans-serif;
-} */
-
-@media screen and (max-width: 768px) {
-  p{
-    font-size: 18px;
+  .testimonies{
+    padding: 30px;
+    border-radius: 12px;
+    margin: 0 auto;
+    margin-top:10px;
+    font-style: italic;
+    font-weight: bold;
+    display: block;
+    height: 55vh;
+    color: #010000;
+    background: rgba(225, 114, 114, 0.925);
   }
-  h1{
-    font-size: 24px;
+
+  .testimonies img {
+    border-radius: 90%;
+    width: 50px;
+    height: 50px;
   }
-}
