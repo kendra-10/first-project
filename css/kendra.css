@@ -239,16 +239,17 @@ width: 50%;
 }
 
   .testimonies{
-    padding: 30px;
+    padding: 30px 20px;
     border-radius: 12px;
     margin: 0 auto;
-    margin-top:10px;
+    margin-bottom: 25px;
     font-style: italic;
     font-weight: bold;
     display: block;
-    height: 55vh;
+    height: auto;
     color: #010000;
     background: rgba(225, 114, 114, 0.925);
+    overflow: hidden;
   }
 
   .testimonies img {
@@ -256,23 +257,43 @@ width: 50%;
     width: 50px;
     height: 50px;
   }
-
-  /* Stacks project and testimonial cards on small screens */
+ 
+  /* Mobile Responsive Overhaul */
 @media (max-width: 768px) {
-  .project-mansory,
-  #testimonials {
-    grid-template-columns: 1fr; /* Forces 1 column layout */
-    gap: 20px;
-  }
-
-  main {
+  
+  /* Fix Navigation Header */
+  header {
     flex-direction: column;
-    text-align: center;
+    align-items: center;
+    padding: 15px 10px;
   }
 
   nav ul {
-    flex-direction: column;
-    gap: 10px;
+    flex-direction: column;   /* Stack nav links vertically */
+    gap: 12px;
+    padding: 10px 0;
+    align-items: center;
+  }
+
+  /* Force Grid Containers to single column on Mobile */
+  #testimonials,
+  .testimonials-grid,
+  .project-mansory {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 15px;
+  }
+
+  /* Ensure text never overflows */
+  .testimonies p,
+  .testimonies blockquote {
+    font-size: 1rem;
+    line-height: 1.5;
+    word-break: break-word;   /* Prevents extra long words from leaking out */
+  }
+
+  .project img{
+    height: 200px;
   }
 }
 
