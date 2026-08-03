@@ -260,3 +260,47 @@ width: 50%;
     width: 50px;
     height: 50px;
   }
+
+  @media (max-width: 768px) {
+  
+  /* Stack grid items vertically on small screens */
+  .testimonials-container,
+  .projects-container,
+  .grid-container {
+    display: flex;
+    flex-direction: column; /* Stacks cards on top of each other */
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+  }
+
+  /* Make cards take up most of the screen width */
+  .testimonial-card,
+  .card {
+    width: 90%;
+    max-width: 400px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  
+  /* Allow the header to adjust height on small screens */
+  header {
+    flex-direction: column; /* Puts logo on top, links underneath */
+    gap: 12px;
+    padding: 15px 10px;
+    width: 100%;
+  }
+
+  /* Make nav links wrap or scroll smoothly */
+  nav ul {
+    flex-wrap: wrap; /* Allows links to wrap to a second line if needed */
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav ul li a {
+    font-size: 0.85rem; /* Slightly smaller text for mobile */
+  }
+}
