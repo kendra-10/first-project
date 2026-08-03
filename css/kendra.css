@@ -1,3 +1,40 @@
+/* 1. Reset sizing so padding doesn't push width over 100% */
+* {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden; /* Stops horizontal scrolling overflow */
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Header Mobile Adjustment */
+header {
+  display: flex;
+  flex-wrap: wrap; /* Lets nav items wrap if screen is small */
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* 3. Hero Text Adjustment */
+h1 {
+  font-size: 1.8rem; /* Smaller size so it doesn't overflow mobile width */
+  word-wrap: break-word;
+}
 /* These are the styles for the unodered list for all the pages */
 ul {
 display: flex;
