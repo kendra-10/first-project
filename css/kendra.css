@@ -218,11 +218,13 @@ width: 50%;
 
  .project img{
   display: block;
-  max-width: 1600px;
-  height: 300px;
+  width: 100%;
+  max-width: 800px;
+  height: 250px;
+  object-fit: cover;
   border-radius: 8px;
   object-fit: cover;
-  margin: 0 auto;
+  margin: 0 auto 15px auto;
  }
 
 /* These are the styles for the testimonial page */
