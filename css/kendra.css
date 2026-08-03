@@ -50,14 +50,9 @@ font-size: 1.4rem;
 text-decoration: none;
 }
 
-li a{
-  text-decoration: none;
-  color: white;
-}
-
 /* These are the styles for the body of each page */
 body{
-  background-color: rgba(255, 255, 255, 0.6);
+ background-color: rgba(255, 255, 255, 0.6);
  background-image: url('../images/WhatsApp Image 2026-08-01 at 14.55.11.jpeg');
  background-size: cover;
  background-blend-mode: overlay;
@@ -66,7 +61,6 @@ body{
  color: #000000;
  margin: 0;
  padding: 0 10px;
- min-width: 1024px;
 }
 
 p {
@@ -87,7 +81,7 @@ main{
   margin-top: 50px;
   padding: 20px 0;
   width: 100%;
-  min-width: 80vh;
+  min-height: 80vh;
 }
 button {
   background-color: rgb(6, 37, 104);
@@ -110,8 +104,8 @@ button a{
 
 /* These are the styles for the images */
 img {
-  width: 400px;
- height: 400px;
+  max-width: 100%;
+ height: auto;
  /* object-fit: cover; */
   border-radius: 50%;
   margin-left: 30px;
@@ -256,9 +250,28 @@ width: 50%;
   }
 
   .testimonies img {
-    border-radius: 90%;
+    border-radius: 50%;
     width: 50px;
     height: 50px;
   }
+
+  /* Stacks project and testimonial cards on small screens */
+@media (max-width: 768px) {
+  .project-mansory,
+  #testimonials {
+    grid-template-columns: 1fr; /* Forces 1 column layout */
+    gap: 20px;
+  }
+
+  main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
 
   
