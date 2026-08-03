@@ -1,40 +1,3 @@
-/* 1. Reset sizing so padding doesn't push width over 100% */
-* {
-  box-sizing: border-box;
-  max-width: 100%;
-}
-
-html, body {
-  width: 100%;
-  overflow-x: hidden; /* Stops horizontal scrolling overflow */
-  margin: 0;
-  padding: 0;
-}
-
-/* 2. Header Mobile Adjustment */
-header {
-  display: flex;
-  flex-wrap: wrap; /* Lets nav items wrap if screen is small */
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 15px;
-  width: 100%;
-}
-
-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-}
-
-/* 3. Hero Text Adjustment */
-h1 {
-  font-size: 1.8rem; /* Smaller size so it doesn't overflow mobile width */
-  word-wrap: break-word;
-}
 /* These are the styles for the unodered list for all the pages */
 ul {
 display: flex;
@@ -103,7 +66,7 @@ body{
  color: #000000;
  margin: 0;
  padding: 0 10px;
- 
+ min-width: 1024px;
 }
 
 p {
@@ -298,46 +261,4 @@ width: 50%;
     height: 50px;
   }
 
-  @media (max-width: 768px) {
   
-  /* Stack grid items vertically on small screens */
-  .testimonials-container,
-  .projects-container,
-  .grid-container {
-    display: flex;
-    flex-direction: column; /* Stacks cards on top of each other */
-    align-items: center;
-    width: 100%;
-    padding: 10px;
-  }
-
-  /* Make cards take up most of the screen width */
-  .testimonial-card,
-  .card {
-    width: 90%;
-    max-width: 400px;
-    margin-bottom: 20px;
-  }
-}
-
-@media (max-width: 768px) {
-  
-  /* Allow the header to adjust height on small screens */
-  header {
-    flex-direction: column; /* Puts logo on top, links underneath */
-    gap: 12px;
-    padding: 15px 10px;
-    width: 100%;
-  }
-
-  /* Make nav links wrap or scroll smoothly */
-  nav ul {
-    flex-wrap: wrap; /* Allows links to wrap to a second line if needed */
-    justify-content: center;
-    gap: 12px;
-  }
-
-  nav ul li a {
-    font-size: 0.85rem; /* Slightly smaller text for mobile */
-  }
-}
