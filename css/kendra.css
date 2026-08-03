@@ -75,6 +75,11 @@ button {
   cursor: pointer;
 }
 
+button:hover{
+  background-color: rgb(179, 35, 124);
+  color: #ffffff;
+}
+
 button a{
   color: #fff;
   text-decoration: none;
